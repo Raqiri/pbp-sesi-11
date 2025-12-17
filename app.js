@@ -89,11 +89,12 @@ app.delete('/buku/:id', (req, res) => {
 
 
 app.delete('/produk/:id', auth, (req, res) => {
-    const id = req.params.id; // Mengambil ID dari parameter URL 
-    res.send(`Buku ID ${id} berhasil dihapus`); // Pesan sukses (sesuai screenshot modul) 
+    const id = req.params.id;
+    res.send(`Buku ID ${id} berhasil dihapus`);
 });
 
 
 app.listen(PORT, () => {
     console.log(`Server berjalan di http://localhost:${PORT}`);
+
 });
